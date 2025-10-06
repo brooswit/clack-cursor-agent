@@ -1,0 +1,1 @@
+# clack-cursor-agent
